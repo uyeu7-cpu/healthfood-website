@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>헬시푸드 - 건강한 식품 전문 기업</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 헤더 -->
+    <header>
+        <div class="container">
+            <h1 class="logo">헬시푸드</h1>
+            <nav>
+                <a href="#about">회사소개</a>
+                <a href="#products">제품소개</a>
+                <a href="#contact">문의하기</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 메인 히어로 섹션 -->
+    <section class="hero">
+        <div class="container">
+            <h2>건강한 식품으로<br>더 나은 삶을 제공합니다</h2>
+            <p>헬시푸드는 자연 그대로의 건강한 식품을 제공하는 전문 기업입니다.</p>
+        </div>
+    </section>
+
+    <!-- 회사 소개 섹션 -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2>회사 소개</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>헬시푸드에 오신 것을 환영합니다</h3>
+                    <p>
+                        헬시푸드는 2020년 설립된 건강 식품 전문 기업으로, 
+                        고품질의 자연 식품을 제공하여 고객의 건강한 라이프스타일을 지원합니다.
+                    </p>
+                    <p>
+                        우리는 엄격한 품질 관리와 지속 가능한 공급망을 통해 
+                        신뢰할 수 있는 제품을 제공하는 것을 최우선으로 합니다.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <div class="placeholder-image"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 제품 소개 섹션 -->
+    <section id="products" class="section bg-light">
+        <div class="container">
+            <h2>주요 제품</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-icon">🥗</div>
+                    <h3>유기농 채소</h3>
+                    <p>화학 비료 없이 재배한 신선한 유기농 채소</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">🌾</div>
+                    <h3>전곡류 제품</h3>
+                    <p>영양이 풍부한 전곡류 제품 라인</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">🥑</div>
+                    <h3>건강 간식</h3>
+                    <p>자연 재료로 만든 건강한 간식류</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">🍯</div>
+                    <h3>천연 식품</h3>
+                    <p>첨가물 없는 천연 원료 제품</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 문의하기 섹션 -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>문의하기</h2>
+            <p class="section-description">궁금한 사항이 있으시면 언제든지 문의해주세요.</p>
+            
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">이름 *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">이메일 *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject">제목 *</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">문의 내용 *</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                
+                <button type="submit" class="btn-submit">문의 보내기</button>
+                
+                <div id="formMessage" class="form-message"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 헬시푸드. All rights reserved.</p>
+            <p>건강한 식품으로 더 나은 삶을 만들어갑니다.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
